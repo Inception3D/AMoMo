@@ -1,0 +1,54 @@
+{
+  "base_revision": "b8fff7315c768468a5333511427288870b2e9635",
+  "sha256": "2929429974cb1c28f1befb6d3532b18631bf4b5371400ae8b43f623d076c5db9",
+  "settings": {
+    "accumulation_steps": 1,
+    "batch_size": 8,
+    "checkpoint_interval": 1000,
+    "contact_dropout_probability": 0.5,
+    "dataset_repeats": {
+      "droid_grasp": 4
+    },
+    "deterministic": false,
+    "endpoint_loss_weight": 1.0,
+    "evaluation_steps": [
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      8000,
+      9000,
+      10000
+    ],
+    "future_frames": 1,
+    "future_noise": "per_step",
+    "future_sigma": 1.0,
+    "global_batch_size": 64,
+    "learning_rate": 0.0008,
+    "length_loss_weight": 1.0,
+    "loader_workers": 4,
+    "lora_alpha": 32,
+    "lora_learning_rate": 0.00028,
+    "lora_rank": 32,
+    "maximum_steps": 10000,
+    "metre_loss_weight": 1.0,
+    "minimum_learning_rate": 8e-06,
+    "rank_batch_sizes": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "rays": true,
+    "seed": 42,
+    "steps": 10000,
+    "warmup_steps": 300
+  }
+}

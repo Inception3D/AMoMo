@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amomo"
+version = "0.1.0"
+description = "The Future as a Query for World Motion Models"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Inception3D" }]
+dependencies = [
+  "torch==2.7.1",
+  "diffusers==0.39.0",
+  "transformers==4.51.3",
+  "accelerate==1.14.0",
+  "huggingface-hub==0.36.2",
+  "safetensors==0.8.0",
+  "numpy==2.4.6",
+  "pillow==12.3.0",
+  "sentencepiece==0.2.2",
+  "ftfy==6.3.1",
+  "pyarrow",
+  "viser>=1.0",
+]
+
+[project.urls]
+Homepage = "https://yubel426.github.io/AMoMo/"
+Paper = "https://arxiv.org/abs/2612.29449"
+Repository = "https://github.com/Inception3D/AMoMo"
+Model = "https://huggingface.co/Inception3D/AMoMo"
+Dataset = "https://huggingface.co/datasets/Inception3D/AMoMo"
+
+[tool.setuptools]
+packages = ["amomo"]
+
+[tool.setuptools.package-data]
+amomo = ["paper_model.json"]
