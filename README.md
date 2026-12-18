@@ -24,8 +24,7 @@ TL;DR: Forecasting contact and metric 3D motion from one RGB image and an instru
 </div>
 <br>
 
-https://github.com/user-attachments/assets/dae98df8-947d-4af9-81dd-b1b61a88c200
-
+https://github.com/user-attachments/assets/3899d445-0100-4553-be5c-4285b9a1cc2f
 ## Getting Started
 
 ### Installation
