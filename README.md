@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://yubel426.github.io/AMoMo/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/amomo_logo_dark.svg">
+      <img src="assets/amomo_logo.svg" width="320" alt="AMoMo">
+    </picture>
+  </a>
+</p>
+
 <h2 align="center">
   <img src="assets/amomo_icon.png" height="24" style="vertical-align: bottom; margin-right: 4px;" />
   AMoMo: The Future as a Query for World Motion Models
